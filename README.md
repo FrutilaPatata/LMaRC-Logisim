@@ -10,6 +10,9 @@ original y de la base de ensamblaje corresponde a mattbatwings. Este proyecto ad
 computadora a Logisim y agrega herramientas para generar las imágenes de ROM,
 incluido el compilador limitado de Python de texto.
 
+El circuito de la computadora está en [`project/LMaRC.circ`](project/LMaRC.circ).
+Abre ese archivo con Logisim-evolution para cargar y ejecutar los programas.
+
 ## Escribir código ensamblador
 
 Crea un archivo `.as` dentro de `programs/`. Escribe una instrucción por línea,
@@ -143,7 +146,7 @@ terminador. Para el ejemplo, las direcciones 0..14 deben contener:
  H  e  l  l  o  ,     w  o  r  l  d  ! LF NUL
 ```
 
-El circuito `../Logisim/LMaRC.circ` inspeccionado tiene RAM, pero **no implementa
+El circuito `project/LMaRC.circ` inspeccionado tiene RAM, pero **no implementa
 una pantalla de texto ni los puertos write_char/buffer_chars**. Por eso la salida
 de `print` se guarda en memoria; cargar la ROM no hace aparecer texto en pantalla.
 Haría falta agregar un periférico para mostrarlo automáticamente. El alfabeto
